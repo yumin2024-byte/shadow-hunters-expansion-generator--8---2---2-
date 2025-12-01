@@ -1,0 +1,260 @@
+{
+  "generatedAt": "2025-12-01T05:04:18.062Z",
+  "reports": [
+    {
+      "theme": "CLASSIC",
+      "type": "CHARACTER",
+      "faction": "SHADOW",
+      "name": "魅魔(MAIGREUR)",
+      "textLength": 159,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasWinLabel": true,
+        "shadowWinCondition": true
+      }
+    },
+    {
+      "theme": "CLASSIC",
+      "type": "CHARACTER",
+      "faction": "HUNTER",
+      "name": "贝尔蒙特家族的守护者",
+      "textLength": 130,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasWinLabel": true,
+        "hunterWinCondition": true
+      }
+    },
+    {
+      "theme": "CLASSIC",
+      "type": "CHARACTER",
+      "faction": "CIVILIAN",
+      "name": "玛丽安",
+      "textLength": 130,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasWinLabel": true,
+        "civilianWinUnique": true
+      }
+    },
+    {
+      "theme": "CLASSIC",
+      "type": "WHITE",
+      "faction": null,
+      "name": "圣水",
+      "textLength": 37,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasEffectDesc": true
+      }
+    },
+    {
+      "theme": "CLASSIC",
+      "type": "BLACK",
+      "faction": null,
+      "name": "圣水",
+      "textLength": 41,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasEffectDesc": true
+      }
+    },
+    {
+      "theme": "CLASSIC",
+      "type": "AREA",
+      "faction": null,
+      "name": "吸血鬼杀手(VAMPIRE KILLER)",
+      "textLength": 345,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasDigits": true
+      }
+    },
+    {
+      "theme": "CYBERPUNK",
+      "type": "CHARACTER",
+      "faction": "SHADOW",
+      "name": "瓦尔基里",
+      "textLength": 129,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasWinLabel": true,
+        "shadowWinCondition": true
+      }
+    },
+    {
+      "theme": "CYBERPUNK",
+      "type": "CHARACTER",
+      "faction": "CIVILIAN",
+      "name": "瑞贝卡的霰弹枪",
+      "textLength": 121,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasWinLabel": true,
+        "civilianWinUnique": true
+      }
+    },
+    {
+      "theme": "CYBERPUNK",
+      "type": "WHITE",
+      "faction": null,
+      "name": "斯安威斯坦 (SANDEVISTAN)",
+      "textLength": 76,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasEffectDesc": true
+      }
+    },
+    {
+      "theme": "CYBERPUNK",
+      "type": "HERMIT",
+      "faction": null,
+      "name": "斯安威斯坦 (SANDEVISTAN)",
+      "textLength": 95,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasEffectLabel": true
+      }
+    },
+    {
+      "theme": "CYBERPUNK",
+      "type": "AREA",
+      "faction": null,
+      "name": "斯安威斯坦 (SANDEVISTAN)",
+      "textLength": 99,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasDigits": true
+      }
+    },
+    {
+      "theme": "LOVECRAFT",
+      "type": "CHARACTER",
+      "faction": "HUNTER",
+      "name": "乔治·拉莱耶",
+      "textLength": 135,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasWinLabel": true,
+        "hunterWinCondition": true
+      }
+    },
+    {
+      "theme": "LOVECRAFT",
+      "type": "WHITE",
+      "faction": null,
+      "name": "黄金蜂蜜酒",
+      "textLength": 69,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasEffectDesc": true
+      }
+    },
+    {
+      "theme": "LOVECRAFT",
+      "type": "HERMIT",
+      "faction": null,
+      "name": "死灵之书 (NECRONOMICON)",
+      "textLength": 81,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasEffectLabel": true
+      }
+    },
+    {
+      "theme": "GHIBLI",
+      "type": "CHARACTER",
+      "faction": "SHADOW",
+      "name": "幽灵公主的面具",
+      "textLength": 145,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasWinLabel": true,
+        "shadowWinCondition": true
+      }
+    },
+    {
+      "theme": "GHIBLI",
+      "type": "CHARACTER",
+      "faction": "HUNTER",
+      "name": "哈尔 (HAKU)",
+      "textLength": 110,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasWinLabel": true,
+        "hunterWinCondition": false
+      }
+    },
+    {
+      "theme": "GHIBLI",
+      "type": "WHITE",
+      "faction": null,
+      "name": "飞行石 (天空之城)",
+      "textLength": 38,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasEffectDesc": true
+      }
+    },
+    {
+      "theme": "GHIBLI",
+      "type": "BLACK",
+      "faction": null,
+      "name": "钙西法 (哈尔的心脏)",
+      "textLength": 78,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasEffectDesc": true
+      }
+    },
+    {
+      "theme": "GHIBLI",
+      "type": "AREA",
+      "faction": null,
+      "name": "猫巴士",
+      "textLength": 132,
+      "checks": {
+        "nonEmptyName": true,
+        "nonEmptyText": true,
+        "minLengthOk": true,
+        "hasDigits": true
+      }
+    }
+  ]
+}

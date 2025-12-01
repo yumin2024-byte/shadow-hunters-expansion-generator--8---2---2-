@@ -1,0 +1,5 @@
+{
+  "name": "Shadow Hunters Expansion Generator",
+  "description": "A generator for custom Shadow Hunters board game character cards using Gemini AI. Features rule-compliant mechanics, anime-style art generation, and print-ready layouts.",
+  "requestFramePermissions": []
+}
